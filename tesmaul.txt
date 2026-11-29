@@ -2,3 +2,4 @@ maulana dwi ferbrian arajak
 - c++
 - python 
 - membuat website 
+- belajar komputer
